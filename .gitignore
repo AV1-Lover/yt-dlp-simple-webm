@@ -1,0 +1,4 @@
+/target
+/bin
+*.json.tmp
+yt-dlp-simple-webm.json
